@@ -1,0 +1,6 @@
+{
+  "name": "Smart Food Storage Spoilage Monitor",
+  "description": "Full-stack IoT spoilage risk monitoring platform with real-time ESP32 hardware ingestion, Web Serial, risk engine, and data science analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
